@@ -1,0 +1,26 @@
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\bin\Debug\net10.0\SARISARI_STATUS.runtimeconfig.json
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\bin\Debug\net10.0\SARISARI_STATUS.dll
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\bin\Debug\net10.0\SARISARI_STATUS.pdb
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.AssemblyInfoInputs.cache
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.AssemblyInfo.cs
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.csproj.CoreCompileInputs.cache
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.dll
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\refint\SARISARI_STATUS.dll
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.pdb
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.genruntimeconfig.cache
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\ref\SARISARI_STATUS.dll
+C:\Users\hazar\Downloads\ExpirationDateChecker_Updated (3)\ExpirationDateChecker_Almost\ExpirationDateChecker_DATA\ExpirationDateChecker_with_Customer_DATA\ExpirationDateChecker (2)\ExpirationDateChecker\obj\Debug\net10.0\SARISARI.105D0FFF.Up2Date
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\bin\Debug\net10.0\SARISARI_STATUS.runtimeconfig.json
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\bin\Debug\net10.0\SARISARI_STATUS.dll
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\bin\Debug\net10.0\SARISARI_STATUS.pdb
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.AssemblyInfoInputs.cache
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.AssemblyInfo.cs
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.csproj.CoreCompileInputs.cache
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.dll
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\refint\SARISARI_STATUS.dll
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.pdb
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI_STATUS.genruntimeconfig.cache
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\ref\SARISARI_STATUS.dll
+C:\Users\hazar\OneDrive\Desktop\Sari-sari Status\ExpirationDateChecker\obj\Debug\net10.0\SARISARI.105D0FFF.Up2Date

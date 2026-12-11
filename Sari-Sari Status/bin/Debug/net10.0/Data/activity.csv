@@ -1,0 +1,73 @@
+﻿Timestamp,Username,Role,Action
+2024-03-14 08:12:05,manager,Manager,Logged in
+2024-03-14 08:15:42,manager,Manager,"Added batch 101: 30 x Lucky Me Pancit Canton, expires 2024-11-15"
+2024-03-14 08:16:10,manager,Manager,Logged out
+2024-06-21 14:03:18,customer,Customer,Customer session started
+2024-06-21 14:03:49,customer,Customer,Cart: added 5 x Lucky Me Pancit Canton
+2024-06-21 14:04:12,customer,Customer,Receipt RCP-20240621-0001 created: 5 unit(s) for 'Marco' (pending)
+2024-06-21 14:04:20,customer,Customer,Customer session ended
+2024-06-21 14:05:01,cashier,Cashier,Logged in
+2024-06-21 14:05:19,cashier,Cashier,Validated receipt RCP-20240621-0001: 5 unit(s) for 'Marco' (5 x Lucky Me Pancit Canton)
+2024-06-21 14:06:00,cashier,Cashier,Logged out
+2025-02-09 09:30:11,manager,Manager,Logged in
+2025-02-09 09:31:04,manager,Manager,"Added batch 145: 40 x Silver Swan Soy Sauce at 18.50 each, expires 2026-02-09"
+2025-02-09 09:31:30,manager,Manager,Logged out
+2025-09-18 16:42:03,customer,Customer,Customer session started
+2025-09-18 16:42:35,customer,Customer,Cart: added 3 x Silver Swan Soy Sauce
+2025-09-18 16:42:58,customer,Customer,Receipt RCP-20250918-0001 created: 3 unit(s) for 'Elena' (pending)
+2025-09-18 16:43:10,customer,Customer,Customer session ended
+2025-09-18 16:44:02,cashier,Cashier,Logged in
+2025-09-18 16:44:25,cashier,Cashier,Validated receipt RCP-20250918-0001: 3 unit(s) for 'Elena' (3 x Silver Swan Soy Sauce)
+2025-09-18 16:45:10,cashier,Cashier,Logged out
+2026-11-12 04:18:55,manager,Manager,Logged in
+2026-11-12 04:18:58,manager,Manager,Set a new password (required change)
+2026-11-12 04:19:17,manager,Manager,"Added batch 210: 22 x Milo, expires 2027-02-02"
+2026-11-12 04:19:19,manager,Manager,Logged out
+2026-11-12 04:26:04,manager,Manager,Logged in
+2026-11-12 04:26:10,manager,Manager,Logged out
+2026-11-12 04:26:16,cashier,Cashier,Logged in
+2026-11-12 04:26:19,cashier,Cashier,Set a new password (required change)
+2026-11-12 04:26:25,cashier,Cashier,Logged out
+2026-12-05 23:52:48,customer,Customer,Customer session started
+2026-12-05 23:52:57,customer,Customer,Cart: added 2 x Milo
+2026-12-05 23:53:28,customer,Customer,Receipt RCP-20261205-0001 created: 2 unit(s) for 'Chad' (pending)
+2026-12-06 00:04:27,customer,Customer,Customer session started
+2026-12-06 00:04:56,customer,Customer,Cart: added 12 x Century Tuna Flakes in Oil
+2026-12-06 00:05:08,customer,Customer,Cart: added 11 x Datu Puti Vinegar
+2026-12-06 00:05:17,customer,Customer,Receipt RCP-20261206-0001 created: 23 unit(s) for 'steven' (pending)
+2026-12-06 00:05:20,customer,Customer,Customer session ended
+2026-12-06 00:05:32,cashier,Cashier,Logged in
+2026-12-06 00:05:47,cashier,Cashier,Validated receipt RCP-20261205-0001: 2 unit(s) for 'Chad' (2 x Milo)
+2026-12-06 00:23:39,cashier,Cashier,Logged in
+2026-12-06 00:23:51,cashier,Cashier,Logged out
+2026-12-06 00:23:57,manager,Manager,Logged in
+2026-12-06 00:24:50,manager,Manager,"Added batch 230: 23 x Cream at 40.43 each, expires 2027-01-02"
+2026-12-06 00:25:42,manager,Manager,Logged out
+2026-12-06 00:43:38,manager,Manager,Logged in
+2026-12-06 00:47:41,customer,Customer,Customer session started
+2026-12-06 00:47:55,customer,Customer,Cart: added 2 x C2 Green Tea
+2026-12-06 00:48:04,customer,Customer,Receipt RCP-20261206-0002 created: 2 unit(s) for 'chad' (pending)
+2026-12-06 00:48:08,customer,Customer,Customer session ended
+2026-12-06 00:48:10,customer,Customer,Customer session started
+2026-12-06 00:48:11,customer,Customer,Customer session ended
+2026-12-06 00:48:15,manager,Manager,Logged in
+2026-12-06 00:48:21,manager,Manager,Logged out
+2026-12-06 00:48:25,cashier,Cashier,Logged in
+2026-12-06 01:19:53,customer,Customer,Customer session started
+2026-12-06 01:20:02,customer,Customer,Cart: added 3 x Century Tuna Flakes in Oil
+2026-12-06 01:20:15,customer,Customer,Cart: added 4 x Datu Puti Vinegar
+2026-12-06 01:20:39,customer,Customer,Receipt RCP-20261206-0003 created: 7 unit(s) for 'lux' (pending)
+2026-12-06 01:20:46,customer,Customer,Customer session ended
+2026-12-06 01:21:01,manager,Manager,Logged in
+2026-12-06 01:21:26,manager,Manager,"Validated receipt RCP-20261206-0003: 7 unit(s) for 'lux' (3 x Century Tuna Flakes in Oil, 4 x Datu Puti Vinegar)"
+2026-12-06 01:26:49,manager,Manager,Logged in
+2026-12-06 01:27:04,manager,Manager,Logged out
+2026-12-06 01:27:09,cashier,Cashier,Logged in
+2026-12-06 01:31:31,manager,Manager,Logged in
+2026-12-06 01:34:07,manager,Manager,Logged in
+2026-12-06 19:41:02,customer,Customer,Customer session started
+2026-12-06 20:49:23,manager,Manager,Logged in
+2026-12-06 20:51:16,manager,Manager,Logged out
+2026-12-06 22:41:03,manager,Manager,Logged in
+2026-12-06 22:41:06,manager,Manager,Logged out
+2026-12-06 22:41:08,customer,Customer,Customer session started

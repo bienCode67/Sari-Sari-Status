@@ -1,0 +1,3 @@
+﻿Username,FullName,Role,PasswordHash,Salt,MustChangePassword
+manager,Store Manager,Manager,Xa3mmuqRRdsVTbXnbYaTNTVDDgkm9pZz9jcO9iOXjOk=,rJUtr22nSw82QUMyYKI5Og==,false
+cashier,Store Cashier,Cashier,VedU+h24YK51yoTThLMWj2IfpxFAuR3H+VPKDMAKiRI=,FBndxMcjQmW2Ri1mNU7pYQ==,false
